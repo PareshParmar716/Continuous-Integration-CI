@@ -1,4 +1,5 @@
 import pytest
+from app import square, cube, fifth_power
 
 
 # Square function
