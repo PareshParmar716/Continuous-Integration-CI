@@ -6,7 +6,7 @@ n = st.number_input('Enter a ingear ',value=1,step=1    )
 
 square = n ** 2 
 cude = n **2 
-fitfth_power = n ** 5 
+fitfth_power = n ** 4
 
 
 
